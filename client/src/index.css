@@ -1,0 +1,102 @@
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f8f5f0;
+    color:#333;
+    overflow-x:hidden;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-track{
+    background:#eee;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#6f4e37;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#4d3425;
+}
+
+/* Images */
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+/* Links */
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+/* Buttons */
+
+button{
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:disabled{
+    opacity:.6;
+    cursor:not-allowed;
+}
+
+/* Inputs */
+
+input,
+textarea,
+select{
+    outline:none;
+}
+
+/* Lists */
+
+ul{
+    list-style:none;
+}
+
+/* Selection */
+
+::selection{
+    background:#6f4e37;
+    color:#fff;
+}
+
+/* Utility */
+
+.text-brown{
+    color:#6f4e37;
+}
+
+.bg-brown{
+    background:#6f4e37;
+}
+
+.shadow-box{
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+}
+
+.rounded-box{
+    border-radius:15px;
+}
